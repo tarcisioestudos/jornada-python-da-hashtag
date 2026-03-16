@@ -1,0 +1,28 @@
+# Byte-compiled / optimized / DLL files (O que você viu no Termux)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambientes Virtuais (Caso você crie um venv para isolar as bibliotecas)
+venv/
+env/
+.venv/
+
+# Segurança (SUPER IMPORTANTE: Ignora o arquivo onde você salvar sua chave da OpenAI)
+.env
+secret.py
+api_key.txt
+
+# IDEs e Editores
+.vscode/
+.idea/
+.project
+.pydevproject
+
+# Arquivos de Sistema
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+

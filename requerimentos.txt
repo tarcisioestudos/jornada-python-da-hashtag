@@ -1,0 +1,18 @@
+# Automação
+pyautogui
+pyperclip
+
+# Dados
+pandas
+openpyxl
+
+# IA e Machine Learning
+scikit-learn
+openai
+
+# Web e Chat
+streamlit
+flask
+flask-socketio
+simple-websocket
+

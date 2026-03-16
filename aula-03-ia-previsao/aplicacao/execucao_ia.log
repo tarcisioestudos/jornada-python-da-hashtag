@@ -1,0 +1,17 @@
+2026-03-15 07:13:46,114 - ERROR - Erro durante o processamento: y contains previously unseen labels: 'baixo_gasto_pagamento_auto'
+2026-03-15 07:14:07,183 - ERROR - Erro durante o processamento: y contains previously unseen labels: 'baixo_gasto_pagamento_auto'
+2026-03-15 07:36:01,073 - INFO - Previsão realizada com sucesso. Resultado: ['Standard']
+2026-03-15 08:22:15,221 - ERROR - ERRO CRÍTICO: Tipo de entrada 'int' não é suportado.
+2026-03-15 08:22:41,627 - ERROR - ERRO CRÍTICO: Tipo de entrada 'str' não é suportado.
+2026-03-15 08:23:27,090 - INFO - Previsão realizada com sucesso. Resultado: ['Standard']
+2026-03-15 08:29:25,638 - INFO - Previsão realizada com sucesso. Resultado: ['Standard']
+2026-03-15 08:37:20,006 - INFO - Previsão realizada com sucesso. Resultado: ['Standard']
+2026-03-15 08:38:01,044 - INFO - Previsão realizada com sucesso. Resultado: ['Standard']
+2026-03-15 08:40:05,872 - ERROR - Dados incompletos (NaN detectado).
+2026-03-15 09:05:56,388 - INFO - Previsão realizada com sucesso. Resultado: ['Standard']
+2026-03-15 09:12:27,813 - INFO - Previsão realizada com sucesso. Resultado: ['Standard']
+2026-03-15 09:16:12,994 - INFO - Previsão realizada com sucesso. Resultado: ['Poor' 'Standard' 'Standard']
+2026-03-15 09:17:08,228 - INFO - Previsão realizada com sucesso. Resultado: ['Poor' 'Standard' 'Standard']
+2026-03-15 09:19:35,033 - INFO - Previsão realizada com sucesso. Resultado: ['Poor' 'Standard' 'Standard']
+2026-03-15 09:31:09,990 - INFO - Previsão realizada com sucesso. Resultado: ['Poor' 'Standard' 'Standard']
+2026-03-15 09:33:32,511 - INFO - Previsão realizada com sucesso. Resultado: ['Standard']
